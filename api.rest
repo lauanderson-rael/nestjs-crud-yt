@@ -1,0 +1,41 @@
+### App Controller
+
+# Hello World
+GET http://localhost:3000
+
+###
+# Teste Endpoint
+GET http://localhost:3000/teste
+
+
+### Users Controller
+
+# List All Users
+GET http://localhost:3000/users
+
+###
+# Get User by ID
+GET http://localhost:3000/users/1
+
+###
+# Create User
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "email": "john@example.com"
+}
+
+###
+# Update User
+PATCH http://localhost:3000/users/1
+Content-Type: application/json
+
+{
+  "name": "John Updated"
+}
+
+###
+# Delete User
+DELETE http://localhost:3000/users/1
